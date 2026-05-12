@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip)">
+    <rect width="64" height="64" fill="url(#grad)"/>
+    <g style="mix-blend-mode:multiply">
+      <rect width="64" height="64" fill="url(#grad)"/>
+    </g>
+  </g>
+  <path d="M24 18L42 32L24 46V18Z" fill="white"/>
+  <defs>
+    <linearGradient id="grad" x1="64" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B5B6F"/>
+      <stop offset="1" stop-color="#417B95"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="64" height="64" rx="12" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>
