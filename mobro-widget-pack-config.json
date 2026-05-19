@@ -1,6 +1,6 @@
 {
   "name": "modbros_media_controls",
   "displayName": "Media Controls",
-  "description": "Media controls widget for the media plugin.",
+  "description": "A collection of interactive media control widgets powered by the ModBros media plugin. Control playback, adjust volume, and navigate tracks directly from your dashboard.",
   "author": "ModBros"
 }

@@ -1,12 +1,14 @@
 {
   "name": "media_control",
   "displayName": "Media Control",
+  "description": "A single icon button that triggers a specific media action when clicked.",
   "filename": "MediaControl.tsx",
   "config": [
     {
       "name": "icon",
       "type": "select",
       "label": "Icon",
+      "description": "The media action icon to display on the button. Each option corresponds to a specific media command: Play, Pause, Next track, or Previous track.",
       "options": [
         {
           "label": "Play",
@@ -30,6 +32,7 @@
       "type": "color",
       "name": "icon_color",
       "label": "Icon",
+      "description": "The color of the media action icon.",
       "defaultValue": {
         "hex": "#ffffff",
         "alpha": 1
@@ -38,27 +41,32 @@
     {
       "type": "color",
       "name": "background_color",
-      "label": "Background"
+      "label": "Background",
+      "description": "The background fill color of the widget."
     },
     {
       "type": "color",
       "name": "border_color",
-      "label": "Color"
+      "label": "Color",
+      "description": "The color of the widget border."
     },
     {
       "type": "number",
       "name": "border_width",
-      "label": "Width"
+      "label": "Width",
+      "description": "The thickness of the widget border in pixels."
     },
     {
       "type": "string",
       "name": "border_radius",
-      "label": "Radius"
+      "label": "Radius",
+      "description": "The corner radius of the widget border. Accepts any valid CSS border-radius value (e.g. '8px' or '50%')."
     },
     {
       "type": "number",
       "name": "padding",
-      "label": "Padding"
+      "label": "Padding",
+      "description": "Inner spacing between the widget edge and the icon, in pixels."
     }
   ],
   "layout": [

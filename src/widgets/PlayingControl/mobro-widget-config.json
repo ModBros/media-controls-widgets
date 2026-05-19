@@ -1,11 +1,13 @@
 {
   "name": "playing_control",
   "displayName": "Playing Control",
+  "description": "A play/pause toggle button that reflects the current playback state of your media player in real time.",
   "filename": "PlayingControl.tsx",
   "config": [
     {
       "name": "playing_metric",
       "label": "Playing Metric",
+      "description": "The Boolean metric from the media plugin that indicates whether media is currently playing. Used to determine which icon and action to display.",
       "type": "metric",
       "filters": {
         "valueTypes": [
@@ -23,6 +25,7 @@
     {
       "name": "play_action",
       "label": "Play Action",
+      "description": "The media plugin action to trigger when the button is clicked while media is paused or stopped.",
       "type": "action",
       "defaultValue": {
         "id": "modbros_media.a_play",
@@ -35,6 +38,7 @@
     {
       "name": "pause_action",
       "label": "Pause Action",
+      "description": "The media plugin action to trigger when the button is clicked while media is currently playing.",
       "type": "action",
       "defaultValue": {
         "id": "modbros_media.a_pause",
@@ -48,6 +52,7 @@
       "type": "color",
       "name": "icon_color",
       "label": "Color",
+      "description": "The color of the play/pause icon.",
       "defaultValue": {
         "hex": "#ffffff",
         "alpha": 1
@@ -56,27 +61,32 @@
     {
       "type": "color",
       "name": "background_color",
-      "label": "Color"
+      "label": "Color",
+      "description": "The background fill color of the widget."
     },
     {
       "type": "color",
       "name": "border_color",
-      "label": "Color"
+      "label": "Color",
+      "description": "The color of the widget border."
     },
     {
       "type": "number",
       "name": "border_width",
-      "label": "Width"
+      "label": "Width",
+      "description": "The thickness of the widget border in pixels."
     },
     {
       "type": "string",
       "name": "border_radius",
-      "label": "Radius"
+      "label": "Radius",
+      "description": "The corner radius of the widget border. Accepts any valid CSS border-radius value (e.g. '8px' or '50%')."
     },
     {
       "type": "number",
       "name": "padding",
-      "label": "Padding"
+      "label": "Padding",
+      "description": "Inner spacing between the widget edge and the icon, in pixels."
     }
   ],
   "layout": [

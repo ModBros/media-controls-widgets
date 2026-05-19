@@ -1,11 +1,13 @@
 {
   "name": "volume_control",
   "displayName": "Volume Control",
+  "description": "A button displaying the current system volume level that toggles mute and unmute on click.",
   "filename": "VolumeControl.tsx",
   "config": [
     {
       "name": "volume_metric",
       "label": "Volume Metric",
+      "description": "The Numeric metric from the media plugin that provides the current volume level. The current value is displayed on the button.",
       "type": "metric",
       "filters": {
         "valueTypes": [
@@ -23,6 +25,7 @@
     {
       "name": "mute_metric",
       "label": "Mute Metric",
+      "description": "The Boolean metric from the media plugin that indicates whether audio is currently muted. Used to visually distinguish the muted from the unmuted state.",
       "type": "metric",
       "filters": {
         "valueTypes": [
@@ -41,6 +44,7 @@
       "type": "color",
       "name": "icon_color",
       "label": "Color",
+      "description": "The color of the volume icon and text label.",
       "defaultValue": {
         "hex": "#ffffff",
         "alpha": 1
@@ -49,27 +53,32 @@
     {
       "type": "color",
       "name": "background_color",
-      "label": "Color"
+      "label": "Color",
+      "description": "The background fill color of the widget."
     },
     {
       "type": "color",
       "name": "border_color",
-      "label": "Color"
+      "label": "Color",
+      "description": "The color of the widget border."
     },
     {
       "type": "number",
       "name": "border_width",
-      "label": "Width"
+      "label": "Width",
+      "description": "The thickness of the widget border in pixels."
     },
     {
       "type": "string",
       "name": "border_radius",
-      "label": "Radius"
+      "label": "Radius",
+      "description": "The corner radius of the widget border. Accepts any valid CSS border-radius value (e.g. '8px' or '50%')."
     },
     {
       "type": "number",
       "name": "padding",
-      "label": "Padding"
+      "label": "Padding",
+      "description": "Inner spacing between the widget edge and the icon, in pixels."
     }
   ],
   "layout": [
