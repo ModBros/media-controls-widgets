@@ -25,11 +25,13 @@ const PlayingControl = () => {
   const ripple = useRipple()
 
   const onClick = (event: MouseEvent) => {
-    console.log('!!', isPlaying)
-
     ripple(event.clientX, event.clientY)
 
-    isPlaying ? pause() : play()
+    if (isPlaying) {
+      pause()
+    } else {
+      play()
+    }
   }
 
   return (

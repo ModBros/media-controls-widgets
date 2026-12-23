@@ -5,11 +5,11 @@ import { Button } from '../../components/Button'
 
 const MediaControl = () => {
   const iconName = useSelectField({ field: 'icon', defaultValue: 'play' })
-  const Icon = MediaControlIcons[iconName] ?? null
+  const Icon = MediaControlIcons[iconName as keyof typeof MediaControlIcons] ?? null
 
   return (
     <Button>
-      <Icon />
+      {Icon && <Icon />}
     </Button>
   )
 }

@@ -10,16 +10,12 @@
       "description": "The Boolean metric from the media plugin that indicates whether media is currently playing. Used to determine which icon and action to display.",
       "type": "metric",
       "filters": {
-        "valueTypes": [
-          "Boolean"
-        ]
+        "valueTypes": ["Boolean"]
       },
       "defaultValue": {
         "id": "modbros_media.m_playing",
         "plugin": "modbros_media",
-        "categories": [
-          "media"
-        ]
+        "categories": ["media"]
       }
     },
     {
@@ -30,9 +26,7 @@
       "defaultValue": {
         "id": "modbros_media.a_play",
         "plugin": "modbros_media",
-        "categories": [
-          "media"
-        ]
+        "categories": ["media"]
       }
     },
     {
@@ -43,15 +37,13 @@
       "defaultValue": {
         "id": "modbros_media.a_pause",
         "plugin": "modbros_media",
-        "categories": [
-          "media"
-        ]
+        "categories": ["media"]
       }
     },
     {
       "type": "color",
       "name": "icon_color",
-      "label": "Color",
+      "label": "Icon",
       "description": "The color of the play/pause icon.",
       "defaultValue": {
         "hex": "#ffffff",
@@ -61,17 +53,22 @@
     {
       "type": "color",
       "name": "background_color",
-      "label": "Color",
+      "label": "Background",
       "description": "The background fill color of the widget."
     },
     {
       "type": "color",
       "name": "border_color",
       "label": "Color",
-      "description": "The color of the widget border."
+      "description": "The color of the widget border.",
+      "visibleIf": {
+        "field": "border_width",
+        "gt": 0
+      }
     },
     {
       "type": "number",
+      "defaultValue": 0,
       "name": "border_width",
       "label": "Width",
       "description": "The thickness of the widget border in pixels."
@@ -98,9 +95,7 @@
       "label": "Padding",
       "collapsible": true,
       "collapsed": true,
-      "children": [
-        "padding"
-      ]
+      "children": ["padding"]
     },
     {
       "type": "fieldset",
@@ -108,8 +103,21 @@
       "collapsible": true,
       "collapsed": true,
       "children": [
-        "icon_color",
-        "background_color"
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["icon_color"]
+            },
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["background_color"]
+            }
+          ]
+        }
       ]
     },
     {
@@ -118,9 +126,22 @@
       "collapsible": true,
       "collapsed": true,
       "children": [
-        "border_color",
-        "border_width",
-        "border_radius"
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["border_width"]
+            },
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["border_radius"]
+            }
+          ]
+        },
+        "border_color"
       ]
     }
   ]

@@ -6,27 +6,28 @@
   "config": [
     {
       "name": "icon",
-      "type": "select",
+      "type": "button-group",
       "label": "Icon",
       "description": "The media action icon to display on the button. Each option corresponds to a specific media command: Play, Pause, Next track, or Previous track.",
       "options": [
         {
-          "label": "Play",
+          "icon": "md/MdSkipPrevious",
+          "value": "previous"
+        },
+        {
+          "icon": "md/MdPlayArrow",
           "value": "play"
         },
         {
-          "label": "Pause",
+          "icon": "md/MdPause",
           "value": "pause"
         },
         {
-          "label": "Next",
+          "icon": "md/MdSkipNext",
           "value": "next"
-        },
-        {
-          "label": "Previous",
-          "value": "previous"
         }
-      ]
+      ],
+      "defaultValue": "play"
     },
     {
       "type": "color",
@@ -48,10 +49,15 @@
       "type": "color",
       "name": "border_color",
       "label": "Color",
-      "description": "The color of the widget border."
+      "description": "The color of the widget border.",
+      "visibleIf": {
+        "field": "border_width",
+        "gt": 0
+      }
     },
     {
       "type": "number",
+      "defaultValue": 0,
       "name": "border_width",
       "label": "Width",
       "description": "The thickness of the widget border in pixels."
@@ -76,9 +82,7 @@
       "label": "Padding",
       "collapsible": true,
       "collapsed": true,
-      "children": [
-        "padding"
-      ]
+      "children": ["padding"]
     },
     {
       "type": "fieldset",
@@ -86,8 +90,21 @@
       "collapsible": true,
       "collapsed": true,
       "children": [
-        "icon_color",
-        "background_color"
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["icon_color"]
+            },
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["background_color"]
+            }
+          ]
+        }
       ]
     },
     {
@@ -96,9 +113,22 @@
       "collapsible": true,
       "collapsed": true,
       "children": [
-        "border_color",
-        "border_width",
-        "border_radius"
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["border_width"]
+            },
+            {
+              "type": "column",
+              "span": "s-12",
+              "children": ["border_radius"]
+            }
+          ]
+        },
+        "border_color"
       ]
     }
   ]
